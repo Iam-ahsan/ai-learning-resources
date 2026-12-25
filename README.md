@@ -7,6 +7,8 @@ Free, practical guides for curious professionals, students and career switchers.
 - **[AI Product Manager Roadmap 2027](ai-product-manager-2027.md)** — a four-week, no-code-to-start learning plan with nine free learning links.
 - [Product brief worksheet](product-brief.md)
 - [20-example evaluation scorecard (CSV)](evaluation-scorecard.csv)
+- **[AI Agent Evaluation Checklist](agent-evaluation-checklist.md)** — 12 reproducible synthetic tests for agent outcomes, traces and safe actions.
+- **[AI Evaluation Learning Roadmap 2027](ai-evaluation-roadmap-2027.md)** — a free 30-day portfolio challenge.
 
 More AI career roadmaps and learning guides will be added here. Follow [@usgradsolutions](https://www.instagram.com/usgradsolutions/) for bite-size explainers.
 
