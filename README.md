@@ -4,6 +4,7 @@ Free, practical guides for curious professionals, students and career switchers.
 
 ## Start here
 
+- **[AI Engineer Roadmap 2027](ai-engineer-roadmap-2027.md)** — eight layers, 96 learning topics and eight practical portfolio exercises.
 - **[AI Product Manager Roadmap 2027](ai-product-manager-2027.md)** — a four-week, no-code-to-start learning plan with nine free learning links.
 - [Product brief worksheet](product-brief.md)
 - [20-example evaluation scorecard (CSV)](evaluation-scorecard.csv)
