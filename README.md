@@ -9,6 +9,7 @@ Free, practical guides for curious professionals, students and career switchers.
 - [20-example evaluation scorecard (CSV)](evaluation-scorecard.csv)
 - **[AI Agent Evaluation Checklist](agent-evaluation-checklist.md)** — 12 reproducible synthetic tests for agent outcomes, traces and safe actions.
 - **[AI Evaluation Learning Roadmap 2027](ai-evaluation-roadmap-2027.md)** — a free 30-day portfolio challenge.
+- **[Agentic AI System Design Lab](agentic-system-design-lab.md)** — five fictional architecture exercises with failure tests, metrics and design tradeoffs for shipping assistants, invoice processing, recommenders, coding agents and evaluation platforms.
 
 More AI career roadmaps and learning guides will be added here. Follow [@usgradsolutions](https://www.instagram.com/usgradsolutions/) for bite-size explainers.
 
